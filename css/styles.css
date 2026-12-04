@@ -1,0 +1,11 @@
+body {
+  background-color: lightgray;
+}
+.title {
+  text-align: center;
+  color: darkblue;
+}
+.desc {
+  text-align: center;
+  background-color: lightcyan;
+}
